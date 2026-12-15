@@ -1,11 +1,11 @@
-# StudyGram (no database): GitHub Pages
+# StudyGram  GitHub Pages
 
-## Publish
-1. On github.com create a **public** repo (e.g. `studygram`).
-2. **Add file → Upload files**: upload `index.html` and `data.json`.
-3. **Add file → Create new file**, type `pdfs/readme.txt` (this makes the `pdfs` folder), commit.
-4. **Settings → Pages → Deploy from a branch → main / root → Save.**
-5. Your site: `https://<your-username>.github.io/<repo>/` (about a minute).
+📚 StudyGram – The Instagram of Study Materials!
+
+Inspired by Instagram's simple, scroll-friendly experience, StudyGram gives students a dedicated space to discover and access PDF study materials. Browse, explore, and find useful academic resources — all in one place.
+
+Your feed, but filled with knowledge. 
+
 
 ## Add a PDF
 1. Open the `pdfs` folder → **Add file → Upload files** → choose the PDF → commit.
